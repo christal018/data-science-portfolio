@@ -2,7 +2,7 @@
 
 My personal data science portfolio, published with **GitHub Pages**.
 
-Visit the live site: **https://\<your-username\>.github.io/data-science-portfolio/**
+Visit the live site: **https://christal018.github.io/data-science-portfolio/**
 
 This repository is intentionally kept lightweight: `index.md` (rendered by
 GitHub Pages as the site entry point) plus the showcase image. Detailed code,

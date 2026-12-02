@@ -27,6 +27,10 @@ BSD-3-Clause license).
 **Key finding:** Median income is the strongest predictor, and Random Forest
 outperforms Linear Regression (test R² = **0.806** vs **0.576**).
 
+**Limitation:** The dataset comes from the 1990 U.S. census, so the learned
+relationships may not reflect today's housing market, and it lacks contextual
+features such as schools, crime, or neighbourhood amenities.
+
 ![Random Forest predictions](fig_actual_vs_predicted.png)
 
 *Random Forest actual-vs-predicted plot. Points cluster along the perfect
